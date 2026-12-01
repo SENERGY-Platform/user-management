@@ -19,6 +19,8 @@ package docker
 import (
 	"context"
 	"errors"
+	"github.com/moby/moby/api/types/container"
+	"github.com/moby/moby/api/types/network"
 	"log"
 	"sync"
 	"time"
@@ -53,7 +55,10 @@ func Kafka(ctx context.Context, wg *sync.WaitGroup) (kafkaUrl string, err error)
 				wait.ForLog("INFO Awaiting socket connections on"),
 				wait.ForListeningPort("9092/tcp"),
 			),
-			ExposedPorts:    []string{kafkaport + ":9092"},
+			ExposedPorts: []string{"9092/tcp"},
+			HostConfigModifier: func(hostConfig *container.HostConfig) {
+				hostConfig.PortBindings = network.PortMap{network.MustParsePort("9092/tcp"): {{HostPort: kafkaport}}}
+			},
 			AlwaysPullImage: true,
 			Env: map[string]string{
 				"KAFKA_NODE_ID":                                  "1",
