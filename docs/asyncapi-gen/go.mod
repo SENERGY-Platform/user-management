@@ -10,7 +10,7 @@ require (
 require (
 	github.com/KyleBanks/depth v1.2.1 // indirect
 	github.com/SENERGY-Platform/analytics-flow-repo-v2 v1.0.1 // indirect
-	github.com/SENERGY-Platform/analytics-pipeline v0.4.5 // indirect
+	github.com/SENERGY-Platform/analytics-pipeline v0.4.11 // indirect
 	github.com/SENERGY-Platform/developer-notifications v0.0.10 // indirect
 	github.com/SENERGY-Platform/device-repository v1.0.0 // indirect
 	github.com/SENERGY-Platform/gin-middleware v0.14.5 // indirect

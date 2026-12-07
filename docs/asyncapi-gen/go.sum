@@ -8,8 +8,8 @@ github.com/Microsoft/go-winio v0.6.4 h1:kJF2pamtYCWXf0xAT8sAkwKC0pMl2HYBrRPHAqyU
 github.com/Microsoft/go-winio v0.6.4/go.mod h1:1xl5JXG4ze/m74GH6Dc4Mwxfc3VL5siRVQjIAlHH07U=
 github.com/SENERGY-Platform/analytics-flow-repo-v2 v1.0.1 h1:OyWxnNVYe8iXdJ0XGNB2puvuodC0Bi7jiZ2tW2h0HYE=
 github.com/SENERGY-Platform/analytics-flow-repo-v2 v1.0.1/go.mod h1:xs2Rhti6t8tEXqjdfw1rTHpzUEY99KwHBRzRFSJDalI=
-github.com/SENERGY-Platform/analytics-pipeline v0.4.5 h1:c1957BAagxpl9wmWfx4FDea6HYKnfmSwq3PQ22+hRBA=
-github.com/SENERGY-Platform/analytics-pipeline v0.4.5/go.mod h1:5RiqDqXQqaKOLFOyYt7CZM2Ylb/e2Erd7dPHP0hWHnQ=
+github.com/SENERGY-Platform/analytics-pipeline v0.4.11 h1:qY4/ndDZDceDkfSaEZQXaxIHwGFvro2BbQuhp+6fygA=
+github.com/SENERGY-Platform/analytics-pipeline v0.4.11/go.mod h1:5RiqDqXQqaKOLFOyYt7CZM2Ylb/e2Erd7dPHP0hWHnQ=
 github.com/SENERGY-Platform/developer-notifications v0.0.10 h1:96AKGJhU1OVR8Y5kOqfio2+Kp0r08/3ytVvFLTNmcSQ=
 github.com/SENERGY-Platform/developer-notifications v0.0.10/go.mod h1:k144R8cUnhOl9tqMhSb5ASPYiBnFG1ktTs0SC0q2e64=
 github.com/SENERGY-Platform/device-repository v1.0.0 h1:cF2UObrlTM6m/O8Cz6i2/AyzHDKYkMBYwD7i1qOb57k=
