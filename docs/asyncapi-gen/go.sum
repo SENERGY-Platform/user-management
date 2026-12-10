@@ -8,8 +8,8 @@ github.com/Microsoft/go-winio v0.6.4 h1:kJF2pamtYCWXf0xAT8sAkwKC0pMl2HYBrRPHAqyU
 github.com/Microsoft/go-winio v0.6.4/go.mod h1:1xl5JXG4ze/m74GH6Dc4Mwxfc3VL5siRVQjIAlHH07U=
 github.com/SENERGY-Platform/analytics-flow-repo-v2 v1.0.1 h1:OyWxnNVYe8iXdJ0XGNB2puvuodC0Bi7jiZ2tW2h0HYE=
 github.com/SENERGY-Platform/analytics-flow-repo-v2 v1.0.1/go.mod h1:xs2Rhti6t8tEXqjdfw1rTHpzUEY99KwHBRzRFSJDalI=
-github.com/SENERGY-Platform/analytics-pipeline v0.4.5 h1:c1957BAagxpl9wmWfx4FDea6HYKnfmSwq3PQ22+hRBA=
-github.com/SENERGY-Platform/analytics-pipeline v0.4.5/go.mod h1:5RiqDqXQqaKOLFOyYt7CZM2Ylb/e2Erd7dPHP0hWHnQ=
+github.com/SENERGY-Platform/analytics-pipeline v0.4.13 h1:3k/aOiO87c292XFIIefAf6U+5zKUCdNkDwzSRwmtII0=
+github.com/SENERGY-Platform/analytics-pipeline v0.4.13/go.mod h1:5RiqDqXQqaKOLFOyYt7CZM2Ylb/e2Erd7dPHP0hWHnQ=
 github.com/SENERGY-Platform/developer-notifications v0.0.10 h1:96AKGJhU1OVR8Y5kOqfio2+Kp0r08/3ytVvFLTNmcSQ=
 github.com/SENERGY-Platform/developer-notifications v0.0.10/go.mod h1:k144R8cUnhOl9tqMhSb5ASPYiBnFG1ktTs0SC0q2e64=
 github.com/SENERGY-Platform/device-repository v1.0.0 h1:cF2UObrlTM6m/O8Cz6i2/AyzHDKYkMBYwD7i1qOb57k=
@@ -22,8 +22,8 @@ github.com/SENERGY-Platform/mgw-cloud-proxy/cert-manager/lib v0.0.4 h1:+0g0T8Z2n
 github.com/SENERGY-Platform/mgw-cloud-proxy/cert-manager/lib v0.0.4/go.mod h1:UPtGbiAOtGd78qgM0HZrtiKxcn3HebSV5QAZvHme998=
 github.com/SENERGY-Platform/models/go v0.0.0-20261124133222-4fa8ec1f8523 h1:+GntkbOVUI3sM5xbKs2r27EZUjeaXZx1FjoSIi+sZ0M=
 github.com/SENERGY-Platform/models/go v0.0.0-20261124133222-4fa8ec1f8523/go.mod h1:5B2cSnYKuAmeco4mJPhY5eVO+oMqXLmnl9wxh1G7e9E=
-github.com/SENERGY-Platform/permissions-v2 v1.2.1 h1:lwVZNQuFrlqOHDLINYHU5Jo/vy1IUJK19J2L8qJ366M=
-github.com/SENERGY-Platform/permissions-v2 v1.2.1/go.mod h1:w+dan5zqy4/Qtp2kjXqf7djHBE/1WT5TIhXTnqsYpMM=
+github.com/SENERGY-Platform/permissions-v2 v1.2.2 h1:QxhWz7yblwDVXVwI0mU45znGH0vs/14YqBmkv3wE1+8=
+github.com/SENERGY-Platform/permissions-v2 v1.2.2/go.mod h1:w+dan5zqy4/Qtp2kjXqf7djHBE/1WT5TIhXTnqsYpMM=
 github.com/SENERGY-Platform/service-commons v0.0.0-20261201094949-965e4db3037c h1:96HXemZ0m3akf87CDP3xaBUGRqgD/FnTJSYkNPn93M4=
 github.com/SENERGY-Platform/service-commons v0.0.0-20261201094949-965e4db3037c/go.mod h1:dASBk5BzLBrjcR5pG2+x6jihClnOH+BFKt5IAAgnLQo=
 github.com/bool64/dev v0.2.45 h1:3nLKhAS/6Oklk3Mt2lHYSN/Cb4tdAD77KLwzeP+6eYE=

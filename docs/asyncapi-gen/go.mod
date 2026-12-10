@@ -10,14 +10,14 @@ require (
 require (
 	github.com/KyleBanks/depth v1.2.1 // indirect
 	github.com/SENERGY-Platform/analytics-flow-repo-v2 v1.0.1 // indirect
-	github.com/SENERGY-Platform/analytics-pipeline v0.4.5 // indirect
+	github.com/SENERGY-Platform/analytics-pipeline v0.4.13 // indirect
 	github.com/SENERGY-Platform/developer-notifications v0.0.10 // indirect
 	github.com/SENERGY-Platform/device-repository v1.0.0 // indirect
 	github.com/SENERGY-Platform/gin-middleware v0.14.5 // indirect
 	github.com/SENERGY-Platform/go-service-base/struct-logger v0.8.2 // indirect
 	github.com/SENERGY-Platform/mgw-cloud-proxy/cert-manager/lib v0.0.4 // indirect
 	github.com/SENERGY-Platform/models/go v0.0.0-20261124133222-4fa8ec1f8523 // indirect
-	github.com/SENERGY-Platform/permissions-v2 v1.2.1 // indirect
+	github.com/SENERGY-Platform/permissions-v2 v1.2.2 // indirect
 	github.com/SENERGY-Platform/service-commons v0.0.0-20261201094949-965e4db3037c // indirect
 	github.com/bytedance/gopkg v0.1.4 // indirect
 	github.com/bytedance/sonic v1.15.5 // indirect
