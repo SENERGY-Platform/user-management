@@ -4,11 +4,11 @@ go 1.27
 
 require (
 	github.com/SENERGY-Platform/analytics-flow-repo-v2 v1.0.1
-	github.com/SENERGY-Platform/analytics-pipeline v0.4.5
+	github.com/SENERGY-Platform/analytics-pipeline v0.4.13
 	github.com/SENERGY-Platform/api-docs-provider/lib/client v0.0.3
 	github.com/SENERGY-Platform/device-repository v1.0.0
 	github.com/SENERGY-Platform/go-service-base/struct-logger v0.8.2
-	github.com/SENERGY-Platform/permissions-v2 v1.2.1
+	github.com/SENERGY-Platform/permissions-v2 v1.2.2
 	github.com/SENERGY-Platform/service-commons v0.0.0-20261201094949-965e4db3037c
 	github.com/SENERGY-Platform/vault-jwt-go v0.0.0-20261201094950-99633b3a9b09
 	github.com/golang-jwt/jwt v3.2.2+incompatible
