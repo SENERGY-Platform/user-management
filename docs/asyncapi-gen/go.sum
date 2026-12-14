@@ -8,8 +8,8 @@ github.com/Microsoft/go-winio v0.6.4 h1:kJF2pamtYCWXf0xAT8sAkwKC0pMl2HYBrRPHAqyU
 github.com/Microsoft/go-winio v0.6.4/go.mod h1:1xl5JXG4ze/m74GH6Dc4Mwxfc3VL5siRVQjIAlHH07U=
 github.com/SENERGY-Platform/analytics-flow-repo-v2 v1.0.1 h1:OyWxnNVYe8iXdJ0XGNB2puvuodC0Bi7jiZ2tW2h0HYE=
 github.com/SENERGY-Platform/analytics-flow-repo-v2 v1.0.1/go.mod h1:xs2Rhti6t8tEXqjdfw1rTHpzUEY99KwHBRzRFSJDalI=
-github.com/SENERGY-Platform/analytics-pipeline v0.4.5 h1:c1957BAagxpl9wmWfx4FDea6HYKnfmSwq3PQ22+hRBA=
-github.com/SENERGY-Platform/analytics-pipeline v0.4.5/go.mod h1:5RiqDqXQqaKOLFOyYt7CZM2Ylb/e2Erd7dPHP0hWHnQ=
+github.com/SENERGY-Platform/analytics-pipeline v0.4.14 h1:8c79YJ5CcNK/RrWLiEFGeEIECyBkVpx6/X/w7/I2vEY=
+github.com/SENERGY-Platform/analytics-pipeline v0.4.14/go.mod h1:5RiqDqXQqaKOLFOyYt7CZM2Ylb/e2Erd7dPHP0hWHnQ=
 github.com/SENERGY-Platform/developer-notifications v0.0.10 h1:96AKGJhU1OVR8Y5kOqfio2+Kp0r08/3ytVvFLTNmcSQ=
 github.com/SENERGY-Platform/developer-notifications v0.0.10/go.mod h1:k144R8cUnhOl9tqMhSb5ASPYiBnFG1ktTs0SC0q2e64=
 github.com/SENERGY-Platform/device-repository v1.0.0 h1:cF2UObrlTM6m/O8Cz6i2/AyzHDKYkMBYwD7i1qOb57k=
@@ -20,10 +20,10 @@ github.com/SENERGY-Platform/go-service-base/struct-logger v0.8.2 h1:E7NCS1SLDD2K
 github.com/SENERGY-Platform/go-service-base/struct-logger v0.8.2/go.mod h1:kvsSQEb3MU78D+Sepf39nTmLcIJiO4FeFwlcdYZ/PyU=
 github.com/SENERGY-Platform/mgw-cloud-proxy/cert-manager/lib v0.0.4 h1:+0g0T8Z2nJfmsVzqoKX4UyS2MiEAZQUbefbUGBDbsGc=
 github.com/SENERGY-Platform/mgw-cloud-proxy/cert-manager/lib v0.0.4/go.mod h1:UPtGbiAOtGd78qgM0HZrtiKxcn3HebSV5QAZvHme998=
-github.com/SENERGY-Platform/models/go v0.0.0-20261124133222-4fa8ec1f8523 h1:+GntkbOVUI3sM5xbKs2r27EZUjeaXZx1FjoSIi+sZ0M=
-github.com/SENERGY-Platform/models/go v0.0.0-20261124133222-4fa8ec1f8523/go.mod h1:5B2cSnYKuAmeco4mJPhY5eVO+oMqXLmnl9wxh1G7e9E=
-github.com/SENERGY-Platform/permissions-v2 v1.2.1 h1:lwVZNQuFrlqOHDLINYHU5Jo/vy1IUJK19J2L8qJ366M=
-github.com/SENERGY-Platform/permissions-v2 v1.2.1/go.mod h1:w+dan5zqy4/Qtp2kjXqf7djHBE/1WT5TIhXTnqsYpMM=
+github.com/SENERGY-Platform/models/go v0.0.0-20261210081758-236b35840102 h1:WhGu4TmQsL61hu/hGJFHC45V6u1FT7vekTthQiu5g44=
+github.com/SENERGY-Platform/models/go v0.0.0-20261210081758-236b35840102/go.mod h1:5B2cSnYKuAmeco4mJPhY5eVO+oMqXLmnl9wxh1G7e9E=
+github.com/SENERGY-Platform/permissions-v2 v1.3.1 h1:DqN5LNzDWOTJZwPnypHiWbO65TCa5Dyxtft10DZAg7Q=
+github.com/SENERGY-Platform/permissions-v2 v1.3.1/go.mod h1:i/ruzdPEBSDPAVnpL3StcND4uz/SfgMJlB6ugSrEj4E=
 github.com/SENERGY-Platform/service-commons v0.0.0-20261201094949-965e4db3037c h1:96HXemZ0m3akf87CDP3xaBUGRqgD/FnTJSYkNPn93M4=
 github.com/SENERGY-Platform/service-commons v0.0.0-20261201094949-965e4db3037c/go.mod h1:dASBk5BzLBrjcR5pG2+x6jihClnOH+BFKt5IAAgnLQo=
 github.com/bool64/dev v0.2.45 h1:3nLKhAS/6Oklk3Mt2lHYSN/Cb4tdAD77KLwzeP+6eYE=
@@ -159,8 +159,8 @@ github.com/moby/docker-image-spec v1.3.1 h1:jMKff3w6PgbfSa69GfNg+zN/XLhfXJGnEx3N
 github.com/moby/docker-image-spec v1.3.1/go.mod h1:eKmb5VW8vQEh/BAr2yvVNvuiJuY6UIocYsFu/DxxRpo=
 github.com/moby/go-archive v0.3.3 h1:OxxR9paxsluYi+zDUEXTTaIxtkK3viymW+Ka7vRhhME=
 github.com/moby/go-archive v0.3.3/go.mod h1:Npdv43fFqlhZW7Xo8fbm3ZMYFvAGNviUPqX21VERbcE=
-github.com/moby/moby/api v1.57.0 h1:K2ykv5UZjwFCtmtL486T+SUEVrQ46w3v7isf214RCcw=
-github.com/moby/moby/api v1.57.0/go.mod h1:pRZ1QRtx6AVhdckeFYo4DUX4ASNF0SCllhyY6aj2mgg=
+github.com/moby/moby/api v1.57.1 h1:50nISqB0nEvxlxwnfqRR6yc+fB5z95SzwAl0/xHSrqA=
+github.com/moby/moby/api v1.57.1/go.mod h1:pRZ1QRtx6AVhdckeFYo4DUX4ASNF0SCllhyY6aj2mgg=
 github.com/moby/moby/client v0.6.3 h1:XJn2T8YdXBdMgQl7JrOx09NEBuzIpVXcsN2KDHufAKY=
 github.com/moby/moby/client v0.6.3/go.mod h1:7CXNAnAhcwwqjwjXqLembJczRorLfM+5mu0d5363lCc=
 github.com/moby/patternmatcher v0.6.1 h1:qlhtafmr6kgMIJjKJMDmMWq7WLkKIo23hsrpR3x084U=
