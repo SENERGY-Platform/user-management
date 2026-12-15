@@ -24,7 +24,7 @@ jobs:
 
       - name: Test
         timeout-minutes: 120
-        uses: nick-fields/retry@v2
+        uses: nick-fields/retry@v4
         with:
           max_attempts: 3
           retry_on: error
